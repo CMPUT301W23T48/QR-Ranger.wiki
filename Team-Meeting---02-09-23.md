@@ -2,6 +2,7 @@ Location: Meeting on Discord.
 
 ### Member Attendance ###
 * Noah
+* Adam
 
 ### Items ###
 1. Review and edit User Stories.
@@ -20,7 +21,7 @@ US 02.02.02:
 * Ask about scope of comment moderation.
 
 US 01.04.01:
-* Put highest/lowest appear on player profile instead of on a separate leaderboard.
+* Put highest/lowest appear on stats instead of on a separate leaderboard.
 
 US 01.03.01:
 * Unknowns: are points removed when a QR is removed? If not, are points re-added when you scan again?
