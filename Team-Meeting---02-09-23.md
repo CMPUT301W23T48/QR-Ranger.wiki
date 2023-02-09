@@ -3,6 +3,10 @@ Location: Meeting on Discord.
 ### Member Attendance ###
 * Noah
 * Adam
+* Jefferson
+* Minh
+* Benjamin
+* Raymond
 
 ### Items ###
 1. Review and edit User Stories.
