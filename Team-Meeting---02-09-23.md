@@ -28,7 +28,7 @@ US 01.04.01:
 * Put highest/lowest appear on stats instead of on a separate leaderboard.
 
 US 01.03.01:
-* Unknowns: are points removed when a QR is removed? If not, are points re-added when you scan again?
+* Points removed from profile when QR code is removed.
 
 US 01.02.01:
 * Under user profile rather than separate UI.
