@@ -1,15 +1,14 @@
-### Team Meeting 02 09 23 ###
 Location: Meeting on Discord.
 
-### Member Attendance: ###
+### Member Attendance ###
 * Noah
 
-### Items: ###
+### Items ###
 1. Review and edit User Stories.
 2. Begin work on story board.
 3. Potentially finish story board.
 
-### Notes: ###
+### Notes ###
 US 01.07.01:
 * Add popup view showing points, visual representation, other players who have scanned.
 
