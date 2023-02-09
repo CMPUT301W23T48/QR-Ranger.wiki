@@ -3,7 +3,7 @@
 Welcome to the Team48 wiki!
 Please put some basic summary about the app here.
 
-### Features Pages ###
+### Features ###
 List of pages containing descriptions of features:
 
 
