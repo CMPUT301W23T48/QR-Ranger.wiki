@@ -1,3 +1,3 @@
-### Description ###
+### Description
 
-### Step 1 ###
+### Adding A QR Code ###
