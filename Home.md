@@ -26,6 +26,7 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 
 
 ## Part 2 Deliverables ##
-[StoryBoard](https://github.com/CMPUT301W23T48/Team48/wiki/Storyboard-Description)
+* [StoryBoard](https://github.com/CMPUT301W23T48/Team48/wiki/Storyboard-Description)
 
+* [User Specifications](https://github.com/CMPUT301W23T48/Team48/wiki/User-Stories)
 
