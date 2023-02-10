@@ -14,3 +14,18 @@ This screen displays the statistics for other users.
 
 
 # Adding A QR Code #
+
+
+
+
+### Scanner Activities
+
+![Screen Shot 2023-02-10 at 10 28 59 AM](https://user-images.githubusercontent.com/115437688/218173842-bc4acb52-642f-4cb7-9783-a82bbe35bdf2.png)
+
+Allow users to scan new QR code.
+
+
+![Screen Shot 2023-02-10 at 10 28 59 AM](https://user-images.githubusercontent.com/115437688/218175766-cc6c6098-9476-40d7-b3f6-2b2e759f46cb.png)
+
+Show details about 10 highest score players, their rank, their names and their score
+
