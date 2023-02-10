@@ -1,15 +1,31 @@
-### Welcome! ###
+# Welcome! #
 
 Welcome to the Team48 wiki!
 Please put some basic summary about the app here.
 
-### Features ###
+## Team Members: ##
+benjami2 - LostLittleKiddo
+
+aboman - ajboman
+
+jefferso - JFong5
+
+hluong1 - minhalo113
+
+raymond6 - fuzzydomo
+
+cusimano - ncusimano
+
+## Features ##
 List of pages containing descriptions of features:
 
 
-### Team Meetings ###
+## Team Meetings ##
 To see items, notes, and attendance for a specific team meeting, click on the date below:
 * [Team Meeting 02-09-2023](https://github.com/CMPUT301W23T48/Team48/wiki/Team-Meeting---02-09-23)
 
+
+## Part 2 Deliverables ##
+[StoryBoard](https://github.com/CMPUT301W23T48/Team48/wiki/Storyboard-Description)
 
 
