@@ -1,1 +1,1 @@
-![](https://www.figma.com/file/QWKdwfc2lkOyA7lThhsuBQ/301_Storyboard_Team48?node-id=25%3A471&t=mb1jS9qy3GUDj2co-4)
+![image](https://user-images.githubusercontent.com/115437688/218173489-19520846-0de1-4cd8-b8bd-17b09d5e9585.png)
