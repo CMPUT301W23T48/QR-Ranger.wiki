@@ -26,3 +26,11 @@ Allow users to scan new QR code.
 
 Show details about 10 highest score players, their rank, their names and their score
 
+# Viewing Map #
+
+
+### Map
+![Screen Shot 2023-02-10 at 7 44 39 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073796293207527496/image.png)
+
+Shows map along with users current position, along with nearby QR codes, and a search bar to search for geological locations
+
