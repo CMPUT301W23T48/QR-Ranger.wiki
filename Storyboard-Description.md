@@ -44,11 +44,11 @@ Shows map along with users current position, along with nearby QR codes, and a s
 Shows available options to user
 
 ### Change Contact Info
-![Screen Shot 2023-02-10 at 7 52 35 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073797323886432316/image.png)
+![Screen Shot 2023-02-10 at 7 52 35 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073798985904553984/image.png)
 
 Allows user to change contact info
 
 ### Change Username
-![Screen Shot 2023-02-10 at 7 55 29 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073797363258368070/image.png)
+![Screen Shot 2023-02-10 at 7 55 29 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073799064866541598/image.png)
 
 Allows user to change username
