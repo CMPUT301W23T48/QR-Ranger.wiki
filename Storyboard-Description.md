@@ -34,3 +34,21 @@ Show details about 10 highest score players, their rank, their names and their s
 
 Shows map along with users current position, along with nearby QR codes, and a search bar to search for geological locations
 
+
+# User Settings #
+
+
+### View User settings
+![Screen Shot 2023-02-10 at 7 49 15 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073797293024739449/image.png)
+
+Shows available options to user
+
+### Change Contact Info
+![Screen Shot 2023-02-10 at 7 52 35 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073797323886432316/image.png)
+
+Allows user to change contact info
+
+### Change Username
+![Screen Shot 2023-02-10 at 7 55 29 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073797363258368070/image.png)
+
+Allows user to change username
