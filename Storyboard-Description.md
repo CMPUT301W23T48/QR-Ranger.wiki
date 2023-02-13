@@ -52,3 +52,7 @@ Allows user to change contact info
 ![Screen Shot 2023-02-10 at 7 55 29 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073799064866541598/image.png)
 
 Allows user to change username
+
+### Storyboard Path
+<img width="11837" alt="301_Storyboard_Team48" src="https://user-images.githubusercontent.com/97566318/218405430-f394af21-d0bb-41d1-963a-dd929c30572f.png">
+
