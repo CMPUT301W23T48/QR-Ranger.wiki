@@ -30,3 +30,4 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 
 * [User Specifications](https://github.com/CMPUT301W23T48/Team48/wiki/User-Stories)
 
+* [Object-Oriented Analysis](https://github.com/CMPUT301W23T48/Team48/wiki/Object-Oriented Analysis)
