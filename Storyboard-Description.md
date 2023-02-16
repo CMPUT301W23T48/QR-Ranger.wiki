@@ -89,5 +89,5 @@ Allows user to change contact info
 Allows user to change username
 
 # Storyboard Path #
-<img width="11837" alt="301_Storyboard_Team48" src="https://user-images.githubusercontent.com/97566318/218405430-f394af21-d0bb-41d1-963a-dd929c30572f.png">
+<img width="11837" alt="301_Storyboard_Team48" src="https://github.com/fuzzydomo/fuzzydomo/blob/main/301_Storyboard_Team48.png">
 
