@@ -1,5 +1,26 @@
 # Description
 Below are the descriptions for the important screens of our storyboard.
+# User Profile #
+
+### Viewing Your Profile
+
+
+
+### Viewing Your QR Codes
+
+
+
+### User Statistics
+
+
+# Searching #
+
+
+### Search Page
+
+
+# Other Users #
+
 
 ### Other User Profile
 ![Screen Shot 2023-02-10 at 10 24 18 AM](https://user-images.githubusercontent.com/89932630/218156749-41a6ddfc-0c0a-4161-bae4-5f7f06dd8eb3.png) 
