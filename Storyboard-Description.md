@@ -3,21 +3,27 @@ Below are the descriptions for the important screens of our storyboard.
 # User Profile #
 
 ### Viewing Your Profile
+![User Profile](https://github.com/ncusimano/ncusimano/blob/main/capture_20230215173903485.png)
 
-
+Shows the name and contact information of the user, along with their total score. Also allows the user to see an album of their collected QR Codes. 
 
 ### Viewing Your QR Codes
+![QR Code View](https://github.com/ncusimano/ncusimano/blob/main/capture_20230215173952590.png)
 
-
+Shows the name and representation of the QR Code. Can cycle the image to display the picture taken after scanning. Displays comments and who else has scanned the code. Allows the user to delete the code from their profile.
 
 ### User Statistics
+![User Stats Picture](https://github.com/ncusimano/ncusimano/blob/main/capture_20230215173719654.png)
 
+Allows the user to view their total score, number of QR Codes scanned, and access the Leaderboards.
 
 # Searching #
 
 
 ### Search Page
+![Search Page](https://github.com/ncusimano/ncusimano/blob/main/capture_20230215174423438.png)
 
+Allows the user to search for other profiles by name. Displays the results, which are clickable to be taken to different profiles.
 
 # Other Users #
 
