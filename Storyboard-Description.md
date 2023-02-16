@@ -48,6 +48,14 @@ This screen displays the statistics for other users.
 
 Allow users to scan new QR code.
 
+### Confirmation Screen
+![Confirmation](https://github.com/ncusimano/ncusimano/blob/main/capture_20230215175315355.png)
+
+Allows the user to confirm or reject the addition of the QR code they have just scanned.
+
+# Leaderboard #
+
+
 ### Leaderboard
 ![Screen Shot 2023-02-10 at 1 18 43 PM](https://user-images.githubusercontent.com/89932630/218189667-53ac479d-d2b3-42d1-acc4-a3dc5b2bd6db.png)
 
