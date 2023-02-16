@@ -20,6 +20,8 @@ Location: On campus CSC
 * Plan day for splits
 * DCUMENTATION !!!!!!
 * Pick main features to get done first
+* Meet up regularly 
+
 
 
 
