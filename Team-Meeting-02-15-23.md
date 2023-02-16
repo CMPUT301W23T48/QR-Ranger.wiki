@@ -18,7 +18,7 @@ Location: On campus CSC
 * Create branches as name of features
 * If doing pair programing, document which member does what(comments, tests)
 * Plan day for splits
-*** DOCUMENTATION !!!!!!**
+* DCUMENTATION !!!!!!
 * Pick main features to get done first
 
 
