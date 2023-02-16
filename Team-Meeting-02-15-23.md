@@ -21,6 +21,8 @@ Location: On campus CSC
 * DCUMENTATION !!!!!!
 * Pick main features to get done first
 * Meet up regularly 
+* Plan for meeting
+
 
 
 
