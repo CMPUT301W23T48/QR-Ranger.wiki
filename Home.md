@@ -32,3 +32,5 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 
 * [Object-Oriented Analysis](https://github.com/CMPUT301W23T48/Team48/wiki/CRC-cards)
 
+## Part 3 Deliverables ##
+
