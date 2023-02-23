@@ -25,7 +25,7 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 * [Team Meeting 02-09-2023](https://github.com/CMPUT301W23T48/Team48/wiki/Team-Meeting---02-09-23)
 * [Team Meeting 02-15-2023](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Team-Meeting-02-15-23)
 * [Team Meeting 02-16-2023](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Team-Meeting-02-16-23)
-* [Team Meeting 02 22 23](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Team-Meeting-02-22-23)
+* [Team Meeting 02-22-2023](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Team-Meeting-02-22-23)
 
 
 ## Part 2 Deliverables ##
