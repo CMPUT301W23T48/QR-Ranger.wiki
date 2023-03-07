@@ -7,25 +7,25 @@
 
 # Notes:
 
-## Minh, Ben:
-  Done: Player class is created
-  Working On: Player UI
-  Blocked By: QR Code Class
+## Minh, Raymond:
+* Done: Player class is created
+* Working On: Player UI
+* Blocked By: QR Code Class
 
 ## Adam, Ben:
-  Done: Database in Firestore
-  Working On: Connecting Database
-  Blocked By: Nothing so far
+* Done: Database in Firestore
+* Working On: Connecting Database
+* Blocked By: Nothing so far
 
 ## Noah:
-  Done: Looking at camera API, First page for camera XML
-  Working On: Implementing camera functionality
-  Blocked By: Nothing so far
+* Done: Looking at camera API, First page for camera XML
+* Working On: Implementing camera functionality
+* Blocked By: Nothing so far
 
 ## Jefferson:
-  Done: Camera API, camera XML
-  Working On: QRClass
-  Blocked By: Nothing so far
+* Done: Camera API, camera XML
+* Working On: QRClass
+*  Blocked By: Nothing so far
 
 ## Tasks that need to be done:
 * CRC
