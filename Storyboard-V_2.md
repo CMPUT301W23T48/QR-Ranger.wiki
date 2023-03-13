@@ -17,7 +17,7 @@ Shows the name and representation of the QR Code. Can cycle the image to display
 
 
 ### Search Page (US 02.03.01, US 05.01.01)
-![Search Page](https://cdn.discordapp.com/attachments/895164570040143882/1084786607120457848/Screenshot_20230313_043324_QR_Ranger.jpg)
+<img src="https://camo.githubusercontent.com/e56fd9a1da5b3251416d67a0f588f94445095f20005d488b5f0b00f8b3319df2/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363630373132303435373834382f53637265656e73686f745f32303233303331335f3034333332345f51525f52616e6765722e6a7067" alt="Search Page" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786607120457848/Screenshot_20230313_043324_QR_Ranger.jpg" width="275" height="585">
 
 Allows the user to search for other profiles by name. Displays the results, which are clickable to be taken to different profiles.
 
@@ -25,7 +25,7 @@ Allows the user to search for other profiles by name. Displays the results, whic
 
 
 ### Other User Profile (US 01.07.01, US 02.03.01)
-![Screen Shot 2023-02-10 at 10 24 18 AM](https://cdn.discordapp.com/attachments/895164570040143882/1084786606822666320/Screenshot_20230313_043318_QR_Ranger.jpg) 
+<img src="https://camo.githubusercontent.com/9aaa943630384fbd947cb951f7d79e8caa8e8c6c0fe4ff05dddd9ac976bdebfc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363630363832323636363332302f53637265656e73686f745f32303233303331335f3034333331385f51525f52616e6765722e6a7067" alt="Screen Shot 2023-02-10 at 10 24 18 AM" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786606822666320/Screenshot_20230313_043318_QR_Ranger.jpg" width="275" height="585">
 
 This screen displays other user's profiles. From this screen the user can select one of the QR codes in the collection to view, or view this players username, contact information, rank and total score.
 
@@ -45,7 +45,7 @@ Allows the user to confirm or reject the addition of the QR code they have just 
 
 
 ### Leaderboard (US 07.01.01, US 07.02.01)
-![Screen Shot 2023-02-10 at 1 18 43 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786586174099489/Screenshot_20230313_043030_QR_Ranger.jpg)
+<img src="https://camo.githubusercontent.com/520a3f4596a67e13e616cefd7ae0ba124d7b78b11e38fd24e000f330e62f1992/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538373339343634313936302f53637265656e73686f745f32303233303331335f3034333134325f51525f52616e6765722e6a7067" alt="Confirmation" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg" width="275" height="585">
 
 Show details about 3 of the highest scoring players, their rank, their names and their score
 
