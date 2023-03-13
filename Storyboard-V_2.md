@@ -52,7 +52,7 @@ Show details about 3 of the highest scoring players, their rank, their names and
 
 
 ### Map (US 05.02.01, US 06.01.01)
-![Screen Shot 2023-02-10 at 7 44 39 PM](https://cdn.discordapp.com/attachments/859128458389749820/1073796293207527496/image.png)
+![Screen Shot 2023-02-10 at 7 44 39 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786585779839006/Screenshot_20230313_043012_QR_Ranger.jpg)
 
 Shows map along with users current position, along with nearby QR codes, and a search bar to search for geological locations
 
