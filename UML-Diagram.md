@@ -35,7 +35,7 @@ Below are the main Java Classes created.
 ![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-SHA256Hash.bmp)
 
 ### Overview
-https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-ClassesOverview.bmp
+![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-ClassesOverview.bmp)
 
 
 ## Activities
