@@ -3,7 +3,7 @@ Below are the descriptions for the important screens of our storyboard.
 # User Profile #
 
 ### Viewing Your Profile (US 01.02.01, US 01.05.01, US 04.01.01, US 04.02.01)
-![User Profile](https://cdn.discordapp.com/attachments/895164570040143882/1084786586371235891/Screenshot_20230313_043034_QR_Ranger.jpg)
+![User Profile](https://cdn.discordapp.com/attachments/895164570040143882/1084786586371235891/Screenshot_20230313_043034_QR_Ranger.jpg =270x585)
 
 Shows the name and contact information of the user, along with their total score. Also allows the user to see an album of their collected QR Codes, number of QR Codes scanned, and highest and lowest scoring QR codes. 
 
