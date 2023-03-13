@@ -8,7 +8,8 @@ Below are the descriptions for the important screens of our storyboard.
 Shows the name and contact information of the user, along with their total score. Also allows the user to see an album of their collected QR Codes, number of QR Codes scanned, and highest and lowest scoring QR codes. 
 
 ### Viewing Your QR Codes (US 01.02.01, US 01.03.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.06.01)
-![QR Code View](https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg)
+<img src="https://camo.githubusercontent.com/520a3f4596a67e13e616cefd7ae0ba124d7b78b11e38fd24e000f330e62f1992/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538373339343634313936302f53637265656e73686f745f32303233303331335f3034333134325f51525f52616e6765722e6a7067" alt="QR Code View" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg" width="275" height="585">
+
 
 Shows the name and representation of the QR Code. Can cycle the image to display the picture taken after scanning. Displays comments and who else has scanned the code. Allows the user to delete the code from their profile.
 
@@ -56,14 +57,8 @@ Show details about 3 of the highest scoring players, their rank, their names and
 
 Shows map along with users current position, along with nearby QR codes, and a search bar to search for geological locations
 
-
 # User Settings #
 
-
-### View User settings (US 08.02.01, US 04.01.01)
-![Screen Shot 2023-02-10 at 7 49 15 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786585779839006/Screenshot_20230313_043012_QR_Ranger.jpg)
-
-Displays map and geological information to user
 
 ### User Settings
 ![Screen Shot 2023-02-10 at 7 52 35 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786586786467911/Screenshot_20230313_043051_QR_Ranger.jpg)
