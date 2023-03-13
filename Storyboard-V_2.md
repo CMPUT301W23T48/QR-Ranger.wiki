@@ -37,7 +37,7 @@ This screen displays other user's profiles. From this screen the user can select
 Allow users to scan new QR code.
 
 ### Confirmation Screen
-![Confirmation](https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg)
+<img src="https://camo.githubusercontent.com/520a3f4596a67e13e616cefd7ae0ba124d7b78b11e38fd24e000f330e62f1992/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538373339343634313936302f53637265656e73686f745f32303233303331335f3034333134325f51525f52616e6765722e6a7067" alt="Confirmation" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg" width="275" height="585">
 
 Allows the user to confirm or reject the addition of the QR code they have just scanned.
 
@@ -45,7 +45,7 @@ Allows the user to confirm or reject the addition of the QR code they have just 
 
 
 ### Leaderboard (US 07.01.01, US 07.02.01)
-<img src="https://camo.githubusercontent.com/520a3f4596a67e13e616cefd7ae0ba124d7b78b11e38fd24e000f330e62f1992/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538373339343634313936302f53637265656e73686f745f32303233303331335f3034333134325f51525f52616e6765722e6a7067" alt="Confirmation" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786587394641960/Screenshot_20230313_043142_QR_Ranger.jpg" width="275" height="585">
+<img src="https://camo.githubusercontent.com/baa4b601dea32428aa71c85da7791190a94ebc8d76fbdfb692ce401196073345/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538363137343039393438392f53637265656e73686f745f32303233303331335f3034333033305f51525f52616e6765722e6a7067" alt="Screen Shot 2023-02-10 at 1 18 43 PM" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786586174099489/Screenshot_20230313_043030_QR_Ranger.jpg" width="275" height="585">
 
 Show details about 3 of the highest scoring players, their rank, their names and their score
 
