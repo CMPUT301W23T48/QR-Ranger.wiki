@@ -53,7 +53,7 @@ Show details about 3 of the highest scoring players, their rank, their names and
 
 
 ### Map (US 05.02.01, US 06.01.01)
-![Screen Shot 2023-02-10 at 7 44 39 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786585779839006/Screenshot_20230313_043012_QR_Ranger.jpg)
+<img src="https://camo.githubusercontent.com/d03050cb5f816c0926bf3f635d315c9c823b9d9e055d328dbce2c9374da7e639/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538353737393833393030362f53637265656e73686f745f32303233303331335f3034333031325f51525f52616e6765722e6a7067" alt="Screen Shot 2023-02-10 at 7 44 39 PM" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786585779839006/Screenshot_20230313_043012_QR_Ranger.jpg" width="275" height="585">
 
 Shows map along with users current position, along with nearby QR codes, and a search bar to search for geological locations
 
@@ -61,8 +61,7 @@ Shows map along with users current position, along with nearby QR codes, and a s
 
 
 ### User Settings
-![Screen Shot 2023-02-10 at 7 52 35 PM](https://cdn.discordapp.com/attachments/895164570040143882/1084786586786467911/Screenshot_20230313_043051_QR_Ranger.jpg)
-
+<img src="https://camo.githubusercontent.com/fb2ea54192435d6d9fa8a08bce34ae14c856ede100c3eab1bdad70071906ae0e/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839353136343537303034303134333838322f313038343738363538363738363436373931312f53637265656e73686f745f32303233303331335f3034333035315f51525f52616e6765722e6a7067" alt="Screen Shot 2023-02-10 at 7 52 35 PM" data-canonical-src="https://cdn.discordapp.com/attachments/895164570040143882/1084786586786467911/Screenshot_20230313_043051_QR_Ranger.jpg" width="275" height="585">
 Allows user to change contact info, enable or disable geolocation information, and username
 
 # Storyboard Path #
