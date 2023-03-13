@@ -38,6 +38,9 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 * [Object-Oriented Analysis](https://github.com/CMPUT301W23T48/Team48/wiki/CRC-cards)
 
 ## Part 3 Deliverables ##
-TBC
+* [StoryBoard V_2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_2)
+
+* [UML Diagram](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram)
+
 ## Part 4 Deliverables ##
 TBC
