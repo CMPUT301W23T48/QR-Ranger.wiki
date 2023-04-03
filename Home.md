@@ -1,6 +1,7 @@
 # Welcome! #
 
 Welcome to the Team48 wiki!
+
 The app is a QR code scanner that generates a unique gem based on the code scanned. Each scan earns the user points, and the ultimate goal is to accumulate as many points as possible and climb the leader board. The gems are randomly generated, which adds an element of surprise to each scan. The app provides a fun and interactive way for users to compete with one another and collect unique gems.
 
 ## Team Members: ##
