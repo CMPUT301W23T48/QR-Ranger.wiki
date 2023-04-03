@@ -8,7 +8,7 @@ The UML Diagram was created on Figma. For a closer look, please follow [this lin
 Below are the main Java Classes created.
 
 ### Player
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-Player.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/player.png)
 
 ### QRCode
 ![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-QRCode.bmp)
