@@ -1,7 +1,8 @@
 # Description
-Below are the descriptions for the important screens of our storyboard.
+Below are the descriptions for our UI. Below is our whole Storyboard
 # User Profile #
 
+#### UI Mockups
 ### Viewing Your Profile (US 01.02.01, US 01.05.01, US 04.01.01, US 04.02.01)
 ![](https://github.com/fuzzydomo/fuzzydomo/blob/main/storyboard%20stuffs/selfprofile.png)
 Shows the name and contact information of the user, along with their total score. Also allows the user to see an album of their collected QR Codes, number of QR Codes scanned, and highest and lowest scoring QR codes. 
