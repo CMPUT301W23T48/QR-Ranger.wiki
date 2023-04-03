@@ -3,6 +3,9 @@
 The UML Diagram was created on Figma. For a closer look, please follow [this link](https://www.figma.com/file/NKYTaCzfJmOiuz4YPpebC5/UML-Diagram?node-id=0%3A1&t=JhCqNgLyYn7F1dQR-1) to the diagram.
 ![](https://github.com/fuzzydomo/fuzzydomo/blob/main/UML301FINAL.png)
 
+<img width="13481" alt="Part 4 UML" src="https://user-images.githubusercontent.com/97566318/229625828-ba8e7a6f-ab65-4130-880e-3f7d066d9850.png">
+
+
 
 ## Java Classes
 
