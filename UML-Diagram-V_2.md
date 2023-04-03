@@ -64,33 +64,42 @@ Below are the main activities and fragments created.
 ### MainActivity
 ![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-MainActivity.bmp)
 
-### ProfileFragment
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-ProfileFragment.bmp)
+### ProfileView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/profileview.png)
 
-### SearchFragment
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-SearchFragment.bmp)
+### SearchView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/searchview.png)
 
-### LeaderboardFragment
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-LeaderboardFragment.bmp)
+### LeaderboardView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/leaderboardview.png)
 
-### GemFragment
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-GemFragment.bmp)
+### GemView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/gemview.png)
 
-### MapFragment
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-MapFragment.bmp)
+### MapView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/mapview.png)
 
 ### SettingActivity
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-SettingActivity.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/settingactivity.png)
 
 ### QRScannerActivity
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-QRScannerActivity.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrscanneractibity.png)
 
 ### OtherUserProfileActivity
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-OtherUserProfile.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/otheruserprofileactivity.png)
+
+### SearchResultsView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/serachresultview.png)
+
+### CommentView
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/commentview.png)
+
+### GemActivity
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/gemactivity.png)
 
 ### Overview
 Note that Player is connected to ProfileFragment, linking the two overviews together.
 
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-ActivitiesOverview.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/viewtotal.png)
 
           
