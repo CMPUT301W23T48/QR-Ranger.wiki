@@ -1,6 +1,7 @@
 # Figma Diagram 
 
 The UML Diagram was created on Figma. For a closer look, please follow [this link](https://www.figma.com/file/NKYTaCzfJmOiuz4YPpebC5/UML-Diagram?node-id=0%3A1&t=JhCqNgLyYn7F1dQR-1) to the diagram.
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/301_Storyboard_Team48.png)
 
 
 ## Java Classes
