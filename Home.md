@@ -55,7 +55,7 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 * [UML Diagram V2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
 * [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_3)
 * Tool use
-  * UML Diagram,App Mockup and App Flow are drafted and finalized in Figma
+  * Figma was used in the UML diagram, UI mockups, Storyboard both in the drafts and final versions
   * Product Backlog: All components done in Github as a Project
   * Regular and consistent use of GitHub by all team members to share files for the project
 
