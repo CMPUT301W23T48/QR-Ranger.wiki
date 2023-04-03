@@ -11,31 +11,49 @@ Below are the main Java Classes created.
 ![](https://github.com/fuzzydomo/fuzzydomo/blob/main/player.png)
 
 ### QRCode
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-QRCode.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrcode.png)
 
 ### gemID
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-gemID.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/gemid.png)
 
 ### DatabaseController
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-DatabaseControls.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/databasecontrols.png)
 
 ### QRCollection
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-QRCollection.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrcollection.png)
 
 ### PlayerCollection
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-PlayerCollection.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/playercollection.png)
 
 ### UserState
 ![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-UserState.bmp)
 
 ### QRGenerator
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-QRGenerator.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrgenerator.png)
 
 ### SHA256Hash
 ![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-SHA256Hash.bmp)
+-
+### OtherUserProfileActivity
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/otheruserprofileactivity.png)
+
+### QRScannerActivity
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrscanneractibity.png)
+
+### QRListArrayAdapter
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/qrlistarray%20adapter.png)
+
+### Comment
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/comment.png)
+
+### CommentListAdapter
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/commentlistadapter.png)
+
+### CommentCollecion
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/commentcollection.png)
 
 ### Overview
-![](https://github.com/CMPUT301W23T48/QR-Ranger/blob/main/CMPUT301-UML-Part3/CMPUT301-UML-ClassesOverview.bmp)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/aaaa2313.png)
 
 
 ## Activities
