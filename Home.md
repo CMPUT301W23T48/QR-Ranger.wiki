@@ -49,11 +49,12 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 ## Part 4 Deliverables ##
 * Product Backlog
   * [User Stories List](https://github.com/orgs/CMPUT301W23T48/projects/1/views/11)
-  * [Sprint Calandar](https://github.com/orgs/CMPUT301W23T48/projects/1/views/15)
+  * [Sprint Planning Calandar](https://github.com/orgs/CMPUT301W23T48/projects/1/views/15)
   * [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T48/projects/1/views/14)
 * [UML Diagram V2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
 * [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_3)
-*Tool use
+* Tool use
  * UML Diagram,App Mockup and App Flow are drafted and finalized in Figma
  * Product Backlog: All components done in Github as a Project
+ * Regular and consistent use of GitHub by all team members to share files for the project
 
