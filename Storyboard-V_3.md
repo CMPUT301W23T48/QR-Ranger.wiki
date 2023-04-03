@@ -66,5 +66,5 @@ Shows map along with users current position, along with nearby QR codes, and a s
 Allows user to change contact info, enable or disable geolocation information, and username
 
 # Storyboard Path #
-![](https://cdn.discordapp.com/attachments/895164570040143882/1084803398920065035/image.png)
+![](https://github.com/fuzzydomo/fuzzydomo/blob/main/storyboard%20stuffs/storyboard301FINAL.png)
 
