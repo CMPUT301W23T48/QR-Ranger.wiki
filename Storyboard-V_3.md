@@ -45,7 +45,7 @@ Allows users to add comments
 
 Allows users to delete comments
 
-# Users who have scanned this code#
+# Users who have scanned this code
 
 
 ### Other users with the same QR code
