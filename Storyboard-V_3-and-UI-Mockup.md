@@ -5,6 +5,7 @@ Below are the descriptions for our UI. Below is our whole Storyboard
 # User Profile #
 ### Viewing Your Profile (US 01.02.01, US 01.05.01, US 04.01.01, US 04.02.01)
 ![](https://github.com/fuzzydomo/fuzzydomo/blob/main/storyboard%20stuffs/selfprofile.png)
+
 Shows the name and contact information of the user, along with their total score. Also allows the user to see an album of their collected QR Codes, number of QR Codes scanned, and highest and lowest scoring QR codes. 
 
 ### Viewing Your QR Codes (US 01.02.01, US 01.03.01, US 02.02.01, US 02.04.01, US 02.05.01, US 02.06.01)
@@ -18,6 +19,7 @@ Shows the name and representation of the QR Code. Can cycle the image to display
 
 ### Search Page (US 02.03.01, US 05.01.01)
 ![](https://github.com/fuzzydomo/fuzzydomo/blob/main/storyboard%20stuffs/search.png)
+
 Allows the user to search for other profiles by name. Displays the results, which are clickable to be taken to different profiles.
 
 # Other Users #
