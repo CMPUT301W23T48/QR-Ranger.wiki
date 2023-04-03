@@ -48,8 +48,9 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 
 ## Part 4 Deliverables ##
 * Product Backlog
-* [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
-* [Kanban board User Stories Tracker](https://github.com/orgs/CMPUT301W23T05/projects/5/views/3)
-* [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T05/projects/5/views/5)
+*** [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
+*** [Kanban board User Stories Tracker](https://github.com/orgs/CMPUT301W23T05/projects/5/views/3)
+*** [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T05/projects/5/views/5)
+
 * [UML Diagram V2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
 * [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_3)
