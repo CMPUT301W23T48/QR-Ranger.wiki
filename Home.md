@@ -43,6 +43,6 @@ To see items, notes, and attendance for a specific team meeting, click on the da
 * [UML Diagram](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram)
 
 ## Part 4 Deliverables ##
-* [UML DIAGRAM V2] (https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
+* [UML DIAGRAM V2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
 
 * [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_2)
