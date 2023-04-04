@@ -53,7 +53,7 @@ To see items, notes, and attendance for a specific team meeting, click on the da
   * [Sprint Planning Calandar](https://github.com/orgs/CMPUT301W23T48/projects/1/views/15)
   * [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T48/projects/1/views/14)
 * [UML Diagram V2](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/UML-Diagram-V_2)
-* [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_3)
+* [StoryBoard V_3](https://github.com/CMPUT301W23T48/QR-Ranger/wiki/Storyboard-V_3-and-UI-Mockup)
 * Tool use
   * Figma was used in the UML diagram, UI mockups, Storyboard both in the drafts and final versions
   * Product Backlog: All components done in Github as a Project
